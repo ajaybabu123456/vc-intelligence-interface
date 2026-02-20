@@ -1,0 +1,27 @@
+# ========================================
+# GIT PUSH COMMANDS - COPY & PASTE
+# ========================================
+
+# Step 1: Stage all files
+git add .
+
+# Step 2: Commit
+git commit -m "Initial commit: VC Intelligence Interface with live enrichment"
+
+# Step 3: Rename branch to main
+git branch -M main
+
+# Step 4: Add remote (REPLACE YOUR_USERNAME with your GitHub username)
+git remote add origin https://github.com/YOUR_USERNAME/vc-intelligence-interface.git
+
+# Step 5: Push to GitHub
+git push -u origin main
+
+# ========================================
+# DONE! Your code is now on GitHub
+# ========================================
+
+# Next: Deploy on Vercel
+# Go to: https://vercel.com/new
+# Import your GitHub repo
+# Click Deploy
